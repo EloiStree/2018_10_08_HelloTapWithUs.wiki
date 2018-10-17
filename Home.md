@@ -4,4 +4,4 @@
 
 
 ## Downloadable
--[Glossary](https://www.tapwithus.com/wp-content/uploads/2018/09/Tap-Alphabet-Glossary-2.pdf)
+- [Glossary](https://www.tapwithus.com/wp-content/uploads/2018/09/Tap-Alphabet-Glossary-2.pdf)
