@@ -1,0 +1,1 @@
+.ooo. = delete one character when we need to delete all. 
