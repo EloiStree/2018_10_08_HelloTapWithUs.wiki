@@ -1,5 +1,6 @@
 http://map.tapwithus.com/
 
+Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
 
 ## My Standard Tap Map
 
