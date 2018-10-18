@@ -7,40 +7,43 @@ Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
  http://www.russellcottrell.com/greek/utilities/unicoderanges.htm
   2801
 31 Possibility
-# Left
+
+
 ## Signle
--⠁: O....
--⠂: .O...
--⠃: ..O..
--⠄: ...O.
--⠄: ....O
+|Finger code| Left   | Right |
+|---|---|---|
+ O.... | 0 | 5
+ .O... | 1 | 6
+ ..O.. | 2 | 7
+ ...O. | 3 | 8
+ ....O | 4 | 9
 ## Combo
--⠆: ...OO
--⠇: ..OO.
--⠈: .OO..
--⠉: OO...
--⠊: ..O.O
--⠋: .O.O.
--⠌: O.O..
--⠍: .O..O
--⠎: O..O.
--⠏: O...O
--⠐: ..OOO /!\
--⠑: .OOO.
--⠒: OOO.. /!\
--⠓: .O.OO
--⠔: .OO.O
--⠕: O..OO
--⠖: OO.O.
--⠗: O.OO.
--⠘: OO..O
--⠙: O.O.O
--⠚: OOOO.
--⠛: OOO.O
--⠜: OO.OO
--⠝: O.OOO
--⠞: .OOOO
--⠟: OOOOO
+ ...OO | a | A 
+ ..OO. | b | B  
+ .OO.. | c | C 
+ OO... | d | D 
+ ..O.O | e | E 
+ .O.O. | f | F 
+ O.O.. | g | G 
+ .O..O | h | H 
+ O..O. | i | I 
+ O...O | j | J 
+ ..OOO |/!\|/!\
+ .OOO. | k | K 
+ OOO.. |/!\|/!\
+ .O.OO | l | L 
+ .OO.O | m | M 
+ O..OO | n | N 
+OO.O. | o | O 
+ O.OO. | p | P 
+ OO..O | q | Q 
+ O.O.O | r | R 
+ OOOO. | s | S 
+ OOO.O | t | T 
+ OO.OO | u | U 
+ O.OOO | v | V 
+ .OOOO | w | W 
+ OOOOO | x | X 
 
 
 
