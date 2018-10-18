@@ -1,0 +1,1 @@
+https://answers.unity.com/questions/125049/is-there-any-way-to-view-the-console-in-a-build.html
