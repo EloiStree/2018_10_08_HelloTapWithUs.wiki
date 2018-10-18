@@ -8,6 +8,25 @@ Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
   2801
 31 Possibility
 
+## Occupied
+Shift / Switch
+- OOO.. Shift
+- ..OOO Switch
+- OOO.. x2 Shift
+- ..OOO x2 Switch
+X2
+- OO... x2 Volume Up
+- OO.O. x2 Voice Over
+- .O.OO x2 Toogle Layouts
+X3
+- ...O. X3 Sleep
+- OO... X3 Awake
+- OO.O. x3 Voice Over
+- .O.OO x3 Toogle Layouts
+- .OOOO Show/Hid Keyboard
+
+
+
 |ID|Finger code| Left   | Right |
 |---|---|---|---|
 1 | O.... | 0 | 5
