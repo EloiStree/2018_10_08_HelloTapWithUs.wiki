@@ -1,1 +1,1 @@
-https://map.tapwithus.com/
+http://map.tapwithus.com/
