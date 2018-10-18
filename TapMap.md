@@ -8,42 +8,39 @@ Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
   2801
 31 Possibility
 
-
-## Signle
-|Finger code| Left   | Right |
-|---|---|---|
- O.... | 0 | 5
- .O... | 1 | 6
- ..O.. | 2 | 7
- ...O. | 3 | 8
- ....O | 4 | 9
-## Combo
- ...OO | a | A 
- ..OO. | b | B  
- .OO.. | c | C 
- OO... | d | D 
- ..O.O | e | E 
- .O.O. | f | F 
- O.O.. | g | G 
- .O..O | h | H 
- O..O. | i | I 
- O...O | j | J 
- ..OOO |/!\|/!\
- .OOO. | k | K 
- OOO.. |/!\|/!\
- .O.OO | l | L 
- .OO.O | m | M 
- O..OO | n | N 
-OO.O. | o | O 
- O.OO. | p | P 
- OO..O | q | Q 
- O.O.O | r | R 
- OOOO. | s | S 
- OOO.O | t | T 
- OO.OO | u | U 
- O.OOO | v | V 
- .OOOO | w | W 
- OOOOO | x | X 
+|ID|Finger code| Left   | Right |
+|---|---|---|---|
+1 | O.... | 0 | 5
+2 | .O... | 1 | 6
+3 | ..O.. | 2 | 7
+4 | ...O. | 3 | 8
+5 | ....O | 4 | 9
+6 | ...OO | a | A 
+7 | ..OO. | b | B  
+8 | .OO.. | c | C 
+9 | OO... | d | D 
+10 | ..O.O | e | E 
+11 | .O.O. | f | F 
+12 | O.O.. | g | G 
+13 | .O..O | h | H 
+14 | O..O. | i | I 
+15 | O...O | j | J 
+16 | ..OOO |/!\|/!\
+17 | .OOO. | k | K 
+18 | OOO.. |/!\|/!\
+19 | .O.OO | l | L 
+20 | .OO.O | m | M 
+21 | O..OO | n | N 
+22 | OO.O. | o | O 
+23 | O.OO. | p | P 
+24 | OO..O | q | Q 
+25 | O.O.O | r | R 
+26 | OOOO. | s | S 
+27 | OOO.O | t | T 
+28 | OO.OO | u | U 
+29 | O.OOO | v | V 
+30 | .OOOO | w | W 
+31 | OOOOO | x | X 
 
 
 
