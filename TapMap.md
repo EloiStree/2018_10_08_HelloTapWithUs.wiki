@@ -1,6 +1,4 @@
-http://map.tapwithus.com/
-
-Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
+[Tap Mapping](http://map.tapwithus.com/) - [Glossary](https://www.tapwithus.com/wp-content/uploads/2018/09/Tap-Alphabet-Glossary-2.pdf) - [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
 
 ## Occupied by Tap
 - Shift / Switch
