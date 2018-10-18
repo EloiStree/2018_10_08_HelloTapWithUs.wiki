@@ -25,9 +25,9 @@ Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
 13 | .O..O | h | H 
 14 | O..O. | i | I 
 15 | O...O | j | J 
-16 | ..OOO |/!\|/!\
+16 | ..OOO | /!\ | /!\
 17 | .OOO. | k | K 
-18 | OOO.. |/!\|/!\
+18 | OOO.. | /!\ | /!\
 19 | .O.OO | l | L 
 20 | .OO.O | m | M 
 21 | O..OO | n | N 
