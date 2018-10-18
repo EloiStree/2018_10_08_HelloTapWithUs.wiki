@@ -9,7 +9,7 @@ For example:
 - [TapWithUs website](https://www.tapwithus.com/)
 - Developer
   - [Official Git]()
-  - [Tap Tool Box (based Eloi Standard)](https://gitlab.com/eloistree/2018_10_18_hellotapwithus)
+  - [Tap Tool Box (Eloi Standard)](https://gitlab.com/eloistree/2018_10_18_hellotapwithus)
 # No structured information
 ## Downloadable
 - [Glossary](https://www.tapwithus.com/wp-content/uploads/2018/09/Tap-Alphabet-Glossary-2.pdf)
