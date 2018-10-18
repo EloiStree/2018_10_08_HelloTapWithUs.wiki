@@ -2,13 +2,7 @@ http://map.tapwithus.com/
 
 Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
 
-## My Standard Tap Map
-
- http://www.russellcottrell.com/greek/utilities/unicoderanges.htm
-  2801
-31 Possibility
-
-## Occupied
+## Occupied by Tap
 - Shift / Switch
   - OOO.. Shift
   - ..OOO Switch
@@ -25,6 +19,14 @@ Mapping use [USB HID CODE](http://www.freebsddiary.org/APC/usb_hid_usages.php)
   - .O.OO x3 Toogle Layouts
   - .OOOO x3 Show/Hide Keyboard      
 
+
+
+
+## My Standard Tap Map
+
+ http://www.russellcottrell.com/greek/utilities/unicoderanges.htm
+  2801
+31 Possibility
 
 
 |ID|Finger code| Left   | Right |
