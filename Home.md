@@ -1,6 +1,9 @@
 # Hello Tap With Us
 ### Note on the why
-"For my point of view TapWithUs is a keyboard... But it is not what make me work on it. It is the Macro/Triggering part of it that make me fill it like a good product to buy. It is my reasons of this wiki. Explore the possibilities of the devices."
+_"For my point of view TapWithUs is a keyboard... But it is not what make me work on it. It is the Macro/Triggering part of it that make me fill it like a good product to buy. It is my reasons of this wiki. Explore the possibilities of the devices."_
+For example:
+- [Help Speechless](Idea_0001)
+- [Speak with your dentist](Idea_0002)
 
 ## Basic informatino
 - [TapWithUs website](https://www.tapwithus.com/)
