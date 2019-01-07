@@ -62,6 +62,9 @@
 31 | OOOOO | x | X 
 
 
+# Mapping
+[Google Sheet](https://docs.google.com/spreadsheets/d/1gFDLF9vsh73Mjvc65h2y8V-2QepVl19Ejw2ZHe9lWCM/edit?usp=sharing)
+
 
 
 
