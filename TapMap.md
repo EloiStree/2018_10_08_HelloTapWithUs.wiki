@@ -64,6 +64,45 @@
 
 
 
+
+## Tap With Us Window patter
+Using "English USA"
+|ID|Finger code| X1   | X2 | X3
+|---|---|---|---|---|
+1 | O.... |a |v | @| 
+2 | .O... |e | !| =| 
+3 | ..O.. |i | j| |  
+4 | ...O. |o |q | sleep|  
+5 | ....O |u |w | _|  
+6 | ...OO | s| none| none|   
+7 | ..OO. |l | /| +|   
+8 | .OO.. |t | "| #|   
+9 | OO... | n| Vol+| awake|   
+10 | ..O.O |z | none| none|  
+11 | .O.O. |m | | |*  
+12 | O.O.. |n | | |   
+13 | .O..O | u| | |   
+14 | O..O. | k| | |   
+15 | O...O | y| | |    
+16 | ..OOO | /!\  | /!\ 
+17 | .OOO. | del| | |   
+18 | OOO.. | /!\  | /!\ 
+19 | .O.OO | x| | |  
+20 | .OO.O | q| | |   
+21 | O..OO | enter| | |  
+22 | OO.O. | f| | |  
+23 | O.OO. | g| | |  
+24 | OO..O | p| | |  
+25 | O.O.O | w| | |  
+26 | OOOO. | r| | |  
+27 | OOO.O |j | | |  
+28 | OO.OO | x| | |   
+29 | O.OOO | c| | |   
+30 | .OOOO | h| | |   
+31 | OOOOO | space | | |   
+
+
+
 ------------------------------------
 -⠠: .....
 -⠡: .....
