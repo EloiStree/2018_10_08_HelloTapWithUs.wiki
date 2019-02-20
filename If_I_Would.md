@@ -24,8 +24,6 @@ https://www.razer.com/eu-en/downloads
 And I would add all wath is missing in the Razer synapse the is forbidden for them as it is a gameing pad that is close to cheating.
 
 
-## Window
-
 ## Android
 ### Flic
 https://flic.io/   
@@ -37,6 +35,17 @@ I would unwarp the code of [Flic on Android Store](https://play.google.com/store
 ### Razer Synapse
 I would copy the Razer Synape principale and apply it to Tap
 https://www.razer.com/eu-en/downloads
+### Contextual mapping
+On the razer you can switch mapping based on the software targeted !
+That is amazing. If that would apply to TapWIthUs, it woulds meed that...    
+I could use it:
+- In Photoshop
+- In Illustrator
+- In games
+- In Visual studio
+- ...
+All the time without having to switch mapping :)
+
 
 
 ## Community
