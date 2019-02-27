@@ -1,0 +1,26 @@
+- Flic Button Application: https://youtu.be/O6vXoNsVyAs?t=37
+  - Best Of:
+     - Ability to control music
+     - Ability to control spotify
+     - Ability to 
+- Razer Synapse: https://youtu.be/BhQzy29UKA8?t=425
+  - Best of:
+    - Macro !
+    - Mapping linked to the program
+    - Ability to "cheat" on classic player [Fun video](https://youtu.be/XG0_olXLkKg)
+  - On the fly change !
+    - We can configure the Razer during the game in 5-30 seconds. More is useless.
+- Bluetooth triggering of TapWithUs
+  - MUST not be bugging
+  - Bluetooth only, no keyboard
+- Library
+  - Speechless voice: Construct of an API
+    - Mapping [LeftHand](https://map.tapwithus.com/tapmap/crZnqoSroZjhjuWl) [Right Hand](https://map.tapwithus.com/tapmap/q9WKVZSSH5q0vv08)
+  - Firework
+    - Arduino Triggering: https://map.tapwithus.com/tapmap/8YnwevgzUvhUcWbI
+-------------------------------
+# secondary
+- Community of developers? 
+- GitHub developer reaction ?
+ - https://github.com/TapWithUs/tap-unity-plugin/issues/4
+
